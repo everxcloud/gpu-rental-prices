@@ -41,7 +41,7 @@ SUMMARY_COLUMNS = [
     "max_usd_per_gpu_hour",
     "spread_max_over_min",
 ]
-GPUS = ["H100 SXM", "H100 PCIe", "H200", "B200", "A100 80GB", "L40S", "RTX 4090", "RTX 5090"]
+GPUS = ["H100 SXM", "H100 PCIe", "H200", "B200", "B300", "A100 80GB", "L40S", "RTX PRO 6000", "RTX 4090", "RTX 5090"]
 OFFERS = ["on-demand", "spot-community", "reserved-capacity-block"]
 TOLERANCE = 1e-6
 SPREAD_TOLERANCE = 0.0005 + 1e-9  # spread is rounded to three decimals; allow exact half-way values

@@ -2,7 +2,7 @@
 license: cc-by-4.0
 language:
   - en
-pretty_name: EverXCloud GPU Rental Price Report, November 2026
+pretty_name: EverXCloud GPU Rental Price Report
 tags:
   - gpu
   - cloud-computing
@@ -20,10 +20,18 @@ configs:
     data_files:
       - split: train
         path: data/gpu_rental_prices_2026_11.csv
+  - config_name: prices_2026_12
+    data_files:
+      - split: train
+        path: data/gpu_rental_prices_2026_12.csv
   - config_name: summary
     data_files:
       - split: train
         path: data/summary_2026_11.csv
+  - config_name: summary_2026_12
+    data_files:
+      - split: train
+        path: data/summary_2026_12.csv
 ---
 
 <p align="center">
@@ -35,7 +43,9 @@ configs:
   </a>
 </p>
 
-# EverXCloud GPU Rental Price Report, November 2026
+# EverXCloud GPU Rental Price Report
+
+**Latest edition: December 2026** (111 prices, 16 providers, read on 2026-12-11): `data/gpu_rental_prices_2026_12.csv`, `.json` and `data/summary_2026_12.csv`. Report page: https://everxcloud.ai/en/reports/gpu-rental-price-report-2026-12. The December edition adds the B300 and RTX PRO 6000. The description below covers the first edition, November 2026.
 
 Public list prices for renting NVIDIA data center and consumer GPUs in the cloud, normalized to USD per GPU-hour. The dataset contains 75 prices for eight GPUs (H100 SXM, H100 PCIe, H200, B200, A100 80GB, L40S, RTX 4090 and RTX 5090) across 16 cloud providers, read on 2026-10-26 from each provider's official pricing page. Every row records the provider, the GPU, the offer type, the price, the exact listing used and the source URL, so each figure can be traced and checked. A per-GPU summary gives the number of providers, minimum, median, maximum and spread for each offer type.
 
