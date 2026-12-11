@@ -1,0 +1,26 @@
+gpu,offer,providers,min_usd_per_gpu_hour,median_usd_per_gpu_hour,max_usd_per_gpu_hour,spread_max_over_min
+H100 SXM,on-demand,12,3.2,4.35,8.07,2.522
+H100 PCIe,on-demand,3,2.89,3.5,3.79,1.311
+H200,on-demand,11,3.5,5,8.14,2.326
+B200,on-demand,7,7,8.99,14.38,2.054
+B300,on-demand,6,9.29,10.745,18.8,2.024
+A100 80GB,on-demand,9,1.09,1.49,4.24,3.890
+L40S,on-demand,6,0.97,1.56,3.3,3.402
+RTX PRO 6000,on-demand,8,1.8,2.19,5.42,3.011
+RTX 4090,on-demand,3,0.36,0.64,0.89,2.472
+RTX 5090,on-demand,2,0.65,1.02,1.39,2.138
+H100 SXM,spot-community,5,1.54,2.69,2.81,1.825
+H100 PCIe,spot-community,2,1.99,1.995,2,1.005
+H200,spot-community,5,2.29,3,3.701,1.616
+B200,spot-community,4,4.65,5.115,5.98,1.286
+B300,spot-community,5,5.4,6.17,6.94,1.285
+A100 80GB,spot-community,5,0.89,1.19,1.38,1.551
+L40S,spot-community,3,0.74,0.979,1.13,1.527
+RTX PRO 6000,spot-community,5,1.15,1.575,1.75,1.522
+RTX 4090,spot-community,3,0.16,0.27,0.34,2.125
+RTX 5090,spot-community,2,0.25,0.47,0.69,2.760
+H100 SXM,reserved-capacity-block,1,5.97,5.97,5.97,1.000
+H200,reserved-capacity-block,1,6.866,6.866,6.866,1.000
+B200,reserved-capacity-block,1,14.208,14.208,14.208,1.000
+B300,reserved-capacity-block,1,16.146,16.146,16.146,1.000
+A100 80GB,reserved-capacity-block,1,2.546,2.546,2.546,1.000
