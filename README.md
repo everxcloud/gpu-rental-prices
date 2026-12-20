@@ -9,6 +9,8 @@ tags:
   - pricing
   - h100
   - b200
+  - b300
+  - rtx-pro-6000
   - ai-infrastructure
 task_categories:
   - tabular-regression
@@ -19,19 +21,19 @@ configs:
     default: true
     data_files:
       - split: train
-        path: data/gpu_rental_prices_2026_11.csv
-  - config_name: prices_2026_12
-    data_files:
-      - split: train
         path: data/gpu_rental_prices_2026_12.csv
   - config_name: summary
     data_files:
       - split: train
-        path: data/summary_2026_11.csv
-  - config_name: summary_2026_12
+        path: data/summary_2026_12.csv
+  - config_name: prices_2026_11
     data_files:
       - split: train
-        path: data/summary_2026_12.csv
+        path: data/gpu_rental_prices_2026_11.csv
+  - config_name: summary_2026_11
+    data_files:
+      - split: train
+        path: data/summary_2026_11.csv
 ---
 
 <p align="center">
@@ -45,47 +47,53 @@ configs:
 
 # EverXCloud GPU Rental Price Report
 
-**Latest edition: December 2026** (111 prices, 16 providers, read on 2026-12-11): `data/gpu_rental_prices_2026_12.csv`, `.json` and `data/summary_2026_12.csv`. Report page: https://everxcloud.ai/en/reports/gpu-rental-price-report-2026-12. The December edition adds the B300 and RTX PRO 6000. The description below covers the first edition, November 2026.
+**Latest edition: December 2026** (111 prices, 10 GPUs, 16 providers, read on 2026-12-11). The default `prices` and `summary` configs load this edition; the November 2026 edition (75 prices, read on 2026-10-26) stays available as `prices_2026_11` and `summary_2026_11`.
 
-Public list prices for renting NVIDIA data center and consumer GPUs in the cloud, normalized to USD per GPU-hour. The dataset contains 75 prices for eight GPUs (H100 SXM, H100 PCIe, H200, B200, A100 80GB, L40S, RTX 4090 and RTX 5090) across 16 cloud providers, read on 2026-10-26 from each provider's official pricing page. Every row records the provider, the GPU, the offer type, the price, the exact listing used and the source URL, so each figure can be traced and checked. A per-GPU summary gives the number of providers, minimum, median, maximum and spread for each offer type.
+Public list prices for renting NVIDIA data center and consumer GPUs in the cloud, normalized to USD per GPU-hour. The December 2026 edition contains 111 prices for ten GPUs (H100 SXM, H100 PCIe, H200, B200, B300, A100 80GB, L40S, RTX PRO 6000, RTX 4090 and RTX 5090) across 16 cloud providers, read on 2026-12-11 from each provider's official pricing page. Every row records the provider, the GPU, the offer type, the price, the exact listing used and the source URL, so each figure can be traced and checked. A per-GPU summary gives the number of providers, minimum, median, maximum and spread for each offer type.
 
 The dataset is published by EverXCloud Inc., a US-based GPU rental marketplace. It contains third-party public prices only; no EverXCloud prices are included.
 
-- Report page: https://everxcloud.ai/en/reports/gpu-rental-price-report-2026-11
-- Source CSV: https://everxcloud.ai/media/reports/everxcloud-gpu-rental-price-report-2026-11.csv
+- Report page: https://everxcloud.ai/en/reports/gpu-rental-price-report-2026-12
+- Source CSV: https://everxcloud.ai/media/reports/everxcloud-gpu-rental-price-report-2026-12.csv
+- Live index: https://everxcloud.ai/en/gpu-price-index
 - Website: https://everxcloud.ai
 
-## Key findings
+## Key findings (December 2026)
 
-- The median on-demand H100 SXM price across 11 providers is $3.99 per GPU-hour, from $3.14 to $6.16: the most expensive listing costs 2.0× the cheapest.
-- Spot, preemptible and community H100 SXM capacity has a median of $2.30 per GPU-hour across 3 providers, 42% below the on-demand median.
-- The H200 carries a 24% premium over the H100 SXM at the median ($4.94 vs $3.99 on demand, 10 providers).
-- On-demand B200 prices range from $6.00 to $8.60 per GPU-hour across 7 providers, with a median of $8.19.
-- The A100 80GB shows the widest relative spread among data center GPUs: 2.6× between the cheapest ($1.09) and the most expensive ($2.79) on-demand listing, across 9 providers.
-- AWS Capacity Blocks, a short-term reservation, list the H100 at $5.97 and the B200 at $14.21 per GPU-hour, 1.5× and 1.7× the on-demand medians of the other providers.
+- The median on-demand H100 SXM price across 12 providers is $4.35 per GPU-hour, from $3.20 to $8.07: the most expensive listing costs 2.5× the cheapest.
+- Spot, preemptible and community H100 SXM capacity has a median of $2.69 per GPU-hour across 5 providers, 38% below the on-demand median.
+- The H200 carries a 15% premium over the H100 SXM at the median ($5.00 vs $4.35 on demand, 11 providers).
+- On-demand B200 prices range from $7.00 to $14.38 per GPU-hour across 7 providers, with a median of $8.99.
+- The B300 lists at a median of $10.75 per GPU-hour on demand across 6 providers, 20% above the B200 median; its spot and community median is $6.17 across 5 providers.
+- The RTX PRO 6000 lists at a median of $2.19 per GPU-hour on demand across 8 providers, from $1.80 to $5.42.
+- The A100 80GB shows the widest relative spread among data center GPUs: 3.9× between the cheapest ($1.09) and the most expensive ($4.24) on-demand listing, across 9 providers.
+- AWS Capacity Blocks, a short-term reservation, list the H100 at $5.97, the B200 at $14.21 and the B300 at $16.15 per GPU-hour.
 
-## On-demand summary (USD per GPU-hour)
+## On-demand summary, December 2026 (USD per GPU-hour)
 
 | GPU | Providers | Min | Median | Max | Spread (max ÷ min) |
 |---|---:|---:|---:|---:|---:|
-| H100 SXM | 11 | 3.14 | 3.99 | 6.155 | 1.96× |
-| H100 PCIe | 3 | 2.89 | 3.29 | 3.50 | 1.21× |
-| H200 | 10 | 3.62 | 4.94 | 6.305 | 1.74× |
-| B200 | 7 | 6.00 | 8.19 | 8.60 | 1.43× |
-| A100 80GB | 9 | 1.09 | 1.49 | 2.79 | 2.56× |
-| L40S | 6 | 0.97 | 1.56 | 2.25 | 2.32× |
-| RTX 4090 | 3 | 0.39 | 0.64 | 0.89 | 2.28× |
-| RTX 5090 | 2 | 0.65 | 0.92 | 1.19 | 1.83× |
+| H100 SXM | 12 | 3.20 | 4.35 | 8.07 | 2.52× |
+| H100 PCIe | 3 | 2.89 | 3.50 | 3.79 | 1.31× |
+| H200 | 11 | 3.50 | 5.00 | 8.14 | 2.33× |
+| B200 | 7 | 7.00 | 8.99 | 14.38 | 2.05× |
+| B300 | 6 | 9.29 | 10.745 | 18.80 | 2.02× |
+| A100 80GB | 9 | 1.09 | 1.49 | 4.24 | 3.89× |
+| L40S | 6 | 0.97 | 1.56 | 3.30 | 3.40× |
+| RTX PRO 6000 | 8 | 1.80 | 2.19 | 5.42 | 3.01× |
+| RTX 4090 | 3 | 0.36 | 0.64 | 0.89 | 2.47× |
+| RTX 5090 | 2 | 0.65 | 1.02 | 1.39 | 2.14× |
 
-Spot, preemptible and community statistics, and the AWS Capacity Block prices, are in `data/summary_2026_11.csv`.
+Spot, preemptible and community statistics, and the AWS Capacity Block prices, are in `data/summary_2026_12.csv`.
 
 ## Files
 
 | File | Description |
 |---|---|
-| `data/gpu_rental_prices_2026_11.csv` | 75 price rows, one per provider, GPU and offer type. Byte-identical to the CSV published with the report. |
-| `data/gpu_rental_prices_2026_11.json` | The same 75 rows as a JSON array, with prices as numbers. |
-| `data/summary_2026_11.csv` | Statistics per GPU and offer type, computed from the price rows. |
+| `data/gpu_rental_prices_2026_12.csv` | December 2026: 111 price rows, one per provider, GPU and offer type. Byte-identical to the CSV published with the report. |
+| `data/gpu_rental_prices_2026_12.json` | The same 111 rows as a JSON array, with prices as numbers. |
+| `data/summary_2026_12.csv` | Statistics per GPU and offer type, computed from the December price rows. |
+| `data/*_2026_11.*` | November 2026 edition (75 rows, read on 2026-10-26), kept unchanged. |
 | `scripts/check.py` | Integrity check (Python standard library only) of every edition: columns, values, JSON and summary consistency. |
 | `scripts/refresh.py` | Monthly refresher: re-reads each provider's pricing page and writes the next edition (standard library only). |
 | `CITATION.cff` | Citation metadata. |
@@ -93,19 +101,19 @@ Spot, preemptible and community statistics, and the AWS Capacity Block prices, a
 
 ## Column dictionary
 
-### `gpu_rental_prices_2026_11.csv` / `.json`
+### `gpu_rental_prices_YYYY_MM.csv` / `.json`
 
 | Column | Type | Description |
 |---|---|---|
 | `provider` | string | Cloud provider name. |
-| `gpu` | string | GPU model: `H100 SXM`, `H100 PCIe`, `H200`, `B200`, `A100 80GB`, `L40S`, `RTX 4090` or `RTX 5090`. |
+| `gpu` | string | GPU model: `H100 SXM`, `H100 PCIe`, `H200`, `B200`, `B300`, `A100 80GB`, `L40S`, `RTX PRO 6000`, `RTX 4090` or `RTX 5090` (`B300` and `RTX PRO 6000` from December 2026). |
 | `offer` | string | Offer type: `on-demand`; `spot-community` (spot, preemptible or community capacity); `reserved-capacity-block` (short-term reservation, AWS Capacity Blocks only). |
 | `price_usd_per_gpu_hour` | number | Public list price in USD per GPU-hour, excluding tax. |
 | `listing` | string | The listing the price was taken from, including the per-GPU conversion when the provider prices a multi-GPU instance (for example `8x instance $49.24 / 8`). |
 | `source_url` | string | Official pricing page the price was read from. |
-| `retrieved` | date | Date the price was read (`2026-10-26`). |
+| `retrieved` | date | Date the price was read (`2026-12-11` in the December 2026 edition). |
 
-### `summary_2026_11.csv`
+### `summary_YYYY_MM.csv`
 
 | Column | Type | Description |
 |---|---|---|
@@ -119,7 +127,7 @@ Spot, preemptible and community statistics, and the AWS Capacity Block prices, a
 
 ## Methodology
 
-- Prices were read on 2026-10-26 on each provider's official public pricing page, in USD per GPU-hour, excluding tax. No price was estimated, negotiated or taken from a third-party aggregator.
+- Prices were read on each edition's retrieval date (2026-10-26 for November 2026, 2026-12-11 for December 2026) on each provider's official public pricing page, in USD per GPU-hour, excluding tax. No price was estimated, negotiated or taken from a third-party aggregator.
 - One price per provider, GPU and offer type. When a provider lists several configurations for the same GPU, the lowest listed price was kept, and the listing is recorded in the data.
 - Multi-GPU instances are converted to a per-GPU price by dividing the instance price by the number of GPUs (for example CoreWeave and AWS 8-GPU instances).
 - On-demand and spot, preemptible or community prices are reported separately. AWS prices are Capacity Block rates, a short-term reservation, and are not included in the on-demand statistics.
@@ -159,7 +167,7 @@ summary = load_dataset("everxcloud/gpu-rental-prices", "summary", split="train")
 ```python
 import pandas as pd
 
-prices = pd.read_csv("data/gpu_rental_prices_2026_11.csv")
+prices = pd.read_csv("data/gpu_rental_prices_2026_12.csv")
 prices[prices.offer == "on-demand"].groupby("gpu").price_usd_per_gpu_hour.median()
 ```
 
@@ -178,23 +186,23 @@ To preview a refresh locally (network access, Python 3.10+ standard library only
 
 ```bash
 python3 scripts/refresh.py                       # print the report, write nothing
-python3 scripts/refresh.py --write --edition 2026_12
+python3 scripts/refresh.py --write --edition 2027_01
 python3 -m unittest discover -s tests            # offline tests
 ```
 
 ## How to cite
 
-Suggested citation: "Source: EverXCloud GPU Rental Price Report, November 2026", with a link to https://everxcloud.ai/en/reports/gpu-rental-price-report-2026-11.
+Suggested citation: "Source: EverXCloud GPU Rental Price Report, December 2026", with a link to https://everxcloud.ai/en/reports/gpu-rental-price-report-2026-12.
 
 ```bibtex
-@misc{everxcloud_gpu_rental_price_report_2026_11,
+@misc{everxcloud_gpu_rental_price_report_2026_12,
   author       = {{EverXCloud Inc.}},
-  title        = {GPU Rental Price Report, November 2026},
+  title        = {GPU Rental Price Report, December 2026},
   year         = {2026},
-  month        = nov,
-  version      = {2026.11},
-  howpublished = {\url{https://everxcloud.ai/en/reports/gpu-rental-price-report-2026-11}},
-  note         = {Prices retrieved 2026-10-26. Licensed under CC BY 4.0}
+  month        = dec,
+  version      = {2026.12},
+  howpublished = {\url{https://everxcloud.ai/en/reports/gpu-rental-price-report-2026-12}},
+  note         = {Prices retrieved 2026-12-11. Licensed under CC BY 4.0}
 }
 ```
 
