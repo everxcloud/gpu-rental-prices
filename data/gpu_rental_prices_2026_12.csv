@@ -1,14 +1,14 @@
 provider,gpu,offer,price_usd_per_gpu_hour,listing,source_url,retrieved
-Runpod,H100 SXM,on-demand,4.39,Secure Cloud,https://www.runpod.io/pricing,2026-12-11
+Runpod,H100 SXM,on-demand,4.39,Secure Cloud,https://www.runpod.io/pricing,2026-12-21
 Runpod,H100 PCIe,on-demand,2.89,Secure Cloud,https://www.runpod.io/pricing,2026-12-11
-Runpod,H200,on-demand,5.29,Secure Cloud,https://www.runpod.io/pricing,2026-12-11
-Runpod,B200,on-demand,8.99,Secure Cloud,https://www.runpod.io/pricing,2026-12-11
-Runpod,B300,on-demand,9.29,Secure Cloud,https://www.runpod.io/pricing,2026-12-11
-Runpod,A100 80GB,on-demand,2.09,"Secure Cloud, PCIe (SXM: $2.19)",https://www.runpod.io/pricing,2026-12-11
-Runpod,L40S,on-demand,1.09,Secure Cloud,https://www.runpod.io/pricing,2026-12-11
-Runpod,RTX 4090,on-demand,0.89,Secure Cloud,https://www.runpod.io/pricing,2026-12-11
-Runpod,RTX 5090,on-demand,1.39,Secure Cloud,https://www.runpod.io/pricing,2026-12-11
-Runpod,RTX PRO 6000,on-demand,2.69,"Secure Cloud, 96 GB",https://www.runpod.io/pricing,2026-12-11
+Runpod,H200,on-demand,5.29,Secure Cloud,https://www.runpod.io/pricing,2026-12-21
+Runpod,B200,on-demand,8.99,Secure Cloud,https://www.runpod.io/pricing,2026-12-21
+Runpod,B300,on-demand,9.29,Secure Cloud,https://www.runpod.io/pricing,2026-12-21
+Runpod,A100 80GB,on-demand,2.09,"Secure Cloud, PCIe (SXM: $2.19)",https://www.runpod.io/pricing,2026-12-21
+Runpod,L40S,on-demand,1.09,Secure Cloud,https://www.runpod.io/pricing,2026-12-21
+Runpod,RTX 4090,on-demand,0.89,Secure Cloud,https://www.runpod.io/pricing,2026-12-21
+Runpod,RTX 5090,on-demand,1.39,Secure Cloud,https://www.runpod.io/pricing,2026-12-21
+Runpod,RTX PRO 6000,on-demand,2.69,"Secure Cloud, 96 GB",https://www.runpod.io/pricing,2026-12-21
 Runpod,H100 SXM,spot-community,2.69,Community Cloud,https://www.runpod.io/pricing,2026-12-11
 Runpod,H100 PCIe,spot-community,1.99,Community Cloud,https://www.runpod.io/pricing,2026-12-11
 Runpod,H200,spot-community,3.59,Community Cloud,https://www.runpod.io/pricing,2026-12-11
@@ -19,15 +19,15 @@ Runpod,L40S,spot-community,0.74,Community Cloud,https://www.runpod.io/pricing,20
 Runpod,RTX 4090,spot-community,0.34,Community Cloud,https://www.runpod.io/pricing,2026-12-11
 Runpod,RTX 5090,spot-community,0.69,Community Cloud,https://www.runpod.io/pricing,2026-12-11
 Runpod,RTX PRO 6000,spot-community,1.69,"Community Cloud, 96 GB",https://www.runpod.io/pricing,2026-12-11
-Lambda,H100 SXM,on-demand,4.59,"8x instance, per GPU (1x: $4.89)",https://lambda.ai/pricing,2026-12-11
+Lambda,H100 SXM,on-demand,4.59,"8x instance, per GPU (1x: $4.89)",https://lambda.ai/pricing,2026-12-21
 Lambda,H100 PCIe,on-demand,3.79,1x instance,https://lambda.ai/pricing,2026-12-11
-Lambda,B200,on-demand,7.69,"8x instance, per GPU (1x: $7.99)",https://lambda.ai/pricing,2026-12-11
-Lambda,A100 80GB,on-demand,3.19,"8x SXM instance, per GPU",https://lambda.ai/pricing,2026-12-11
-CoreWeave,H100 SXM,on-demand,8.07,"HGX H100, 8x instance $64.56 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
-CoreWeave,H200,on-demand,8.14,"HGX H200, 8x instance $65.12 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
-CoreWeave,B200,on-demand,14.38,"HGX B200, 8x instance $115.04 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
-CoreWeave,A100 80GB,on-demand,4.24,"8x instance $33.92 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
-CoreWeave,L40S,on-demand,3.3,"8x instance $26.40 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
+Lambda,B200,on-demand,7.69,"8x instance, per GPU (1x: $7.99)",https://lambda.ai/pricing,2026-12-21
+Lambda,A100 80GB,on-demand,3.19,"8x SXM instance, per GPU",https://lambda.ai/pricing,2026-12-21
+CoreWeave,H100 SXM,on-demand,8.07,"HGX H100, 8x instance $64.56 / 8, North America",https://www.coreweave.com/pricing,2026-12-21
+CoreWeave,H200,on-demand,8.14,"HGX H200, 8x instance $65.12 / 8, North America",https://www.coreweave.com/pricing,2026-12-21
+CoreWeave,B200,on-demand,14.38,"HGX B200, 8x instance $115.04 / 8, North America",https://www.coreweave.com/pricing,2026-12-21
+CoreWeave,A100 80GB,on-demand,4.24,"8x instance $33.92 / 8, North America",https://www.coreweave.com/pricing,2026-12-21
+CoreWeave,L40S,on-demand,3.3,"8x instance $26.40 / 8, North America",https://www.coreweave.com/pricing,2026-12-21
 CoreWeave,RTX PRO 6000,on-demand,5.42,"Server Edition, high memory, 8x instance $43.36 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
 CoreWeave,H100 SXM,spot-community,2.78,"HGX H100, 8x instance spot $22.24 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
 CoreWeave,H200,spot-community,2.96,"HGX H200, 8x instance spot $23.68 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
@@ -36,20 +36,20 @@ CoreWeave,B300,spot-community,5.4,"HGX B300, 8x instance spot $43.20 / 8, North 
 CoreWeave,A100 80GB,spot-community,1.38,"8x instance spot $11.04 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
 CoreWeave,L40S,spot-community,1.13,"8x instance spot $9.04 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
 CoreWeave,RTX PRO 6000,spot-community,1.75,"Server Edition, high memory, 8x instance spot $14.00 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
-Together AI,H100 SXM,on-demand,3.99,"HGX H100 GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-11
-Together AI,H200,on-demand,5.99,"HGX H200 GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-11
-Together AI,B200,on-demand,9.29,"HGX B200 GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-11
-Together AI,B300,on-demand,11.49,"HGX B300 GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-11
+Together AI,H100 SXM,on-demand,3.99,"HGX H100 GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-21
+Together AI,H200,on-demand,5.99,"HGX H200 GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-21
+Together AI,B200,on-demand,9.29,"HGX B200 GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-21
+Together AI,B300,on-demand,11.49,"HGX B300 GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-21
 Together AI,H100 SXM,spot-community,2,preemptible HGX H100,https://www.together.ai/pricing,2026-12-11
 Together AI,H200,spot-community,3,preemptible HGX H200,https://www.together.ai/pricing,2026-12-11
 Together AI,B200,spot-community,4.65,preemptible HGX B200,https://www.together.ai/pricing,2026-12-11
 Together AI,B300,spot-community,5.75,preemptible HGX B300,https://www.together.ai/pricing,2026-12-11
-Nebius,H100 SXM,on-demand,4.5,"HGX H100, on-demand",https://nebius.com/prices,2026-12-11
-Nebius,H200,on-demand,5.4,on-demand,https://nebius.com/prices,2026-12-11
-Nebius,B200,on-demand,8.5,on-demand,https://nebius.com/prices,2026-12-11
-Nebius,B300,on-demand,9.5,"HGX B300, on-demand",https://nebius.com/prices,2026-12-11
-Nebius,L40S,on-demand,1.55,"from, Intel CPU configuration",https://nebius.com/prices,2026-12-11
-Nebius,RTX PRO 6000,on-demand,1.8,on-demand,https://nebius.com/prices,2026-12-11
+Nebius,H100 SXM,on-demand,4.5,"HGX H100, on-demand",https://nebius.com/prices,2026-12-21
+Nebius,H200,on-demand,5.4,on-demand,https://nebius.com/prices,2026-12-21
+Nebius,B200,on-demand,8.5,on-demand,https://nebius.com/prices,2026-12-21
+Nebius,B300,on-demand,9.5,"HGX B300, on-demand",https://nebius.com/prices,2026-12-21
+Nebius,L40S,on-demand,1.55,"from, Intel CPU configuration",https://nebius.com/prices,2026-12-21
+Nebius,RTX PRO 6000,on-demand,1.8,on-demand,https://nebius.com/prices,2026-12-21
 DigitalOcean,H100 SXM,on-demand,4.41,HGX H100 GPU Droplet,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-11
 DigitalOcean,H200,on-demand,4.47,HGX H200 GPU Droplet,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-11
 DigitalOcean,L40S,on-demand,1.57,GPU Droplet,https://www.digitalocean.com/pricing/gpu-droplets,2026-12-11
@@ -107,6 +107,6 @@ AWS,H200,reserved-capacity-block,6.866,"p5e.48xlarge Capacity Block, US East (Oh
 AWS,B200,reserved-capacity-block,14.208,"p6-b200.48xlarge Capacity Block, US East (N. Virginia), $113.666 / 8",https://aws.amazon.com/ec2/capacityblocks/pricing/,2026-12-11
 AWS,B300,reserved-capacity-block,16.146,"p6-b300.48xlarge Capacity Block, US East (N. Virginia), $129.168 / 8",https://aws.amazon.com/ec2/capacityblocks/pricing/,2026-12-11
 AWS,A100 80GB,reserved-capacity-block,2.546,"p4de.24xlarge Capacity Block, US East (N. Virginia), $20.369 / 8",https://aws.amazon.com/ec2/capacityblocks/pricing/,2026-12-11
-CoreWeave,B300,on-demand,18.8,"HGX B300, 8x instance $150.40 / 8, North America",https://www.coreweave.com/pricing,2026-12-11
+CoreWeave,B300,on-demand,18.8,"HGX B300, 8x instance $150.40 / 8, North America",https://www.coreweave.com/pricing,2026-12-21
 CloudRift,RTX PRO 6000,on-demand,1.99,"96 GB, on-demand",https://www.cloudrift.ai/gpu-rentals,2026-12-11
 CloudRift,H200,on-demand,3.5,"H200 SXM, on-demand",https://www.cloudrift.ai/gpu-rentals,2026-12-11

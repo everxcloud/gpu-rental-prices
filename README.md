@@ -47,7 +47,7 @@ configs:
 
 # EverXCloud GPU Rental Price Report
 
-**Latest edition: December 2026** (111 prices, 10 GPUs, 16 providers, read on 2026-12-11). The default `prices` and `summary` configs load this edition; the November 2026 edition (75 prices, read on 2026-10-26) stays available as `prices_2026_11` and `summary_2026_11`.
+**Latest edition: December 2026** (111 prices, 10 GPUs, 16 providers, read on 2026-12-11; 28 on-demand prices from Runpod, Lambda, CoreWeave, Nebius and Together AI re-read on 2026-12-21, none changed). The default `prices` and `summary` configs load this edition; the November 2026 edition (75 prices, read on 2026-10-26) stays available as `prices_2026_11` and `summary_2026_11`.
 
 Public list prices for renting NVIDIA data center and consumer GPUs in the cloud, normalized to USD per GPU-hour. The December 2026 edition contains 111 prices for ten GPUs (H100 SXM, H100 PCIe, H200, B200, B300, A100 80GB, L40S, RTX PRO 6000, RTX 4090 and RTX 5090) across 16 cloud providers, read on 2026-12-11 from each provider's official pricing page. Every row records the provider, the GPU, the offer type, the price, the exact listing used and the source URL, so each figure can be traced and checked. A per-GPU summary gives the number of providers, minimum, median, maximum and spread for each offer type.
 
@@ -127,6 +127,7 @@ Spot, preemptible and community statistics, and the AWS Capacity Block prices, a
 
 ## Methodology
 
+- On 2026-12-21, the on-demand prices of Runpod, Lambda, CoreWeave, Nebius and Together AI were read again on their official pricing pages; all 28 matched the December edition, so only their `retrieved` date changed. The CoreWeave RTX PRO 6000 row was not updated because the 2026-12-21 read showed a different configuration ($4.90) than the listed Server Edition high-memory node, and spot rows were not re-read.
 - Prices were read on each edition's retrieval date (2026-10-26 for November 2026, 2026-12-11 for December 2026) on each provider's official public pricing page, in USD per GPU-hour, excluding tax. No price was estimated, negotiated or taken from a third-party aggregator.
 - One price per provider, GPU and offer type. When a provider lists several configurations for the same GPU, the lowest listed price was kept, and the listing is recorded in the data.
 - Multi-GPU instances are converted to a per-GPU price by dividing the instance price by the number of GPUs (for example CoreWeave and AWS 8-GPU instances).
