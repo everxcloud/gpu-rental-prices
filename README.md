@@ -56,6 +56,7 @@ The dataset is published by EverXCloud Inc., a US-based GPU rental marketplace. 
 - Report page: https://everxcloud.ai/en/reports/gpu-rental-price-report-2026-12
 - Source CSV: https://everxcloud.ai/media/reports/everxcloud-gpu-rental-price-report-2026-12.csv
 - Live index: https://everxcloud.ai/en/gpu-price-index
+- EverXCloud live prices (not part of this dataset): [GPU rental prices](https://everxcloud.ai/en/pricing?utm_source=github&utm_medium=social&utm_campaign=prices_2612)
 - Website: https://everxcloud.ai
 
 ## Key findings (December 2026)
