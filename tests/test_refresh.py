@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import refresh  # noqa: E402
 
-FIRST_EDITION = ROOT / "data" / "gpu_rental_prices_2026_11.csv"
+FIRST_EDITION = ROOT / "data" / "gpu_rental_prices_2026_10.csv"
 
 
 class PageTest(unittest.TestCase):
@@ -50,7 +50,7 @@ class PipelineTest(unittest.TestCase):
 
     def test_writer_reproduces_published_edition_byte_for_byte(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
-            for path in refresh.write_edition(self.rows, "2026_11", Path(tmp)):
+            for path in refresh.write_edition(self.rows, "2026_10", Path(tmp)):
                 self.assertEqual(path.read_bytes(), (ROOT / "data" / path.name).read_bytes())
 
     def test_unreadable_pages_keep_previous_values(self) -> None:

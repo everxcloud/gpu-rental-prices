@@ -43,7 +43,7 @@ PRICE_COLUMNS = [
     "source_url",
     "retrieved",
 ]
-GPUS = ["H100 SXM", "H100 PCIe", "H200", "B200", "A100 80GB", "L40S", "RTX 4090", "RTX 5090"]
+GPUS = ["H100 SXM", "H100 PCIe", "H200", "B200", "B300", "A100 80GB", "L40S", "RTX PRO 6000", "RTX 4090", "RTX 5090"]
 OFFERS = ["on-demand", "spot-community", "reserved-capacity-block"]
 # A change larger than this ratio is reported as suspicious so the reviewer double-checks it.
 SUSPICIOUS_RATIO = 0.5

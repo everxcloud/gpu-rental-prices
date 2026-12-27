@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 EDITION_RE = re.compile(r"gpu_rental_prices_(\d{4}_(?:0[1-9]|1[0-2]))\.csv$")
-FIRST_EDITION = "2026_11"
+FIRST_EDITION = "2026_10"
 FIRST_EDITION_ROWS = 75
 PRICE_COLUMNS = [
     "provider",

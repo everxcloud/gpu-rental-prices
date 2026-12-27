@@ -34,6 +34,14 @@ configs:
     data_files:
       - split: train
         path: data/summary_2026_11.csv
+  - config_name: prices_2026_10
+    data_files:
+      - split: train
+        path: data/gpu_rental_prices_2026_10.csv
+  - config_name: summary_2026_10
+    data_files:
+      - split: train
+        path: data/summary_2026_10.csv
 ---
 
 <p align="center">
@@ -47,7 +55,9 @@ configs:
 
 # EverXCloud GPU Rental Price Report
 
-**Latest edition: December 2026** (111 prices, 10 GPUs, 16 providers, read on 2026-12-11; 28 on-demand prices from Runpod, Lambda, CoreWeave, Nebius and Together AI re-read on 2026-12-21, none changed). The default `prices` and `summary` configs load this edition; the November 2026 edition (75 prices, read on 2026-10-26) stays available as `prices_2026_11` and `summary_2026_11`.
+**Latest edition: December 2026** (111 prices, 10 GPUs, 16 providers, read on 2026-12-11; 28 on-demand prices from Runpod, Lambda, CoreWeave, Nebius and Together AI re-read on 2026-12-21, none changed). The default `prices` and `summary` configs load this edition; the November 2026 edition (108 prices, read on 2026-11-20) stays available as `prices_2026_11` and `summary_2026_11`, and the first reading (75 prices, read on 2026-10-26) as `prices_2026_10` and `summary_2026_10`.
+
+**Change on 2026-12-27:** the `2026_11` files now hold the prices read on 2026-11-20, the same as the published November report. They held the 2026-10-26 reading before; those rows are unchanged under `2026_10`.
 
 Public list prices for renting NVIDIA data center and consumer GPUs in the cloud, normalized to USD per GPU-hour. The December 2026 edition contains 111 prices for ten GPUs (H100 SXM, H100 PCIe, H200, B200, B300, A100 80GB, L40S, RTX PRO 6000, RTX 4090 and RTX 5090) across 16 cloud providers, read on 2026-12-11 from each provider's official pricing page. Every row records the provider, the GPU, the offer type, the price, the exact listing used and the source URL, so each figure can be traced and checked. A per-GPU summary gives the number of providers, minimum, median, maximum and spread for each offer type.
 
@@ -94,7 +104,8 @@ Spot, preemptible and community statistics, and the AWS Capacity Block prices, a
 | `data/gpu_rental_prices_2026_12.csv` | December 2026: 111 price rows, one per provider, GPU and offer type. Byte-identical to the CSV published with the report. |
 | `data/gpu_rental_prices_2026_12.json` | The same 111 rows as a JSON array, with prices as numbers. |
 | `data/summary_2026_12.csv` | Statistics per GPU and offer type, computed from the December price rows. |
-| `data/*_2026_11.*` | November 2026 edition (75 rows, read on 2026-10-26), kept unchanged. |
+| `data/*_2026_11.*` | November 2026 edition (108 rows, read on 2026-11-20). The price CSV is byte-identical to the one published with the November report. |
+| `data/*_2026_10.*` | First reading (75 rows, read on 2026-10-26), kept unchanged. |
 | `scripts/check.py` | Integrity check (Python standard library only) of every edition: columns, values, JSON and summary consistency. |
 | `scripts/refresh.py` | Monthly refresher: re-reads each provider's pricing page and writes the next edition (standard library only). |
 | `CITATION.cff` | Citation metadata. |
@@ -107,7 +118,7 @@ Spot, preemptible and community statistics, and the AWS Capacity Block prices, a
 | Column | Type | Description |
 |---|---|---|
 | `provider` | string | Cloud provider name. |
-| `gpu` | string | GPU model: `H100 SXM`, `H100 PCIe`, `H200`, `B200`, `B300`, `A100 80GB`, `L40S`, `RTX PRO 6000`, `RTX 4090` or `RTX 5090` (`B300` and `RTX PRO 6000` from December 2026). |
+| `gpu` | string | GPU model: `H100 SXM`, `H100 PCIe`, `H200`, `B200`, `B300`, `A100 80GB`, `L40S`, `RTX PRO 6000`, `RTX 4090` or `RTX 5090` (`B300` and `RTX PRO 6000` from November 2026). |
 | `offer` | string | Offer type: `on-demand`; `spot-community` (spot, preemptible or community capacity); `reserved-capacity-block` (short-term reservation, AWS Capacity Blocks only). |
 | `price_usd_per_gpu_hour` | number | Public list price in USD per GPU-hour, excluding tax. |
 | `listing` | string | The listing the price was taken from, including the per-GPU conversion when the provider prices a multi-GPU instance (for example `8x instance $49.24 / 8`). |
@@ -129,7 +140,7 @@ Spot, preemptible and community statistics, and the AWS Capacity Block prices, a
 ## Methodology
 
 - On 2026-12-21, the on-demand prices of Runpod, Lambda, CoreWeave, Nebius and Together AI were read again on their official pricing pages; all 28 matched the December edition, so only their `retrieved` date changed. The CoreWeave RTX PRO 6000 row was not updated because the 2026-12-21 read showed a different configuration ($4.90) than the listed Server Edition high-memory node, and spot rows were not re-read.
-- Prices were read on each edition's retrieval date (2026-10-26 for November 2026, 2026-12-11 for December 2026) on each provider's official public pricing page, in USD per GPU-hour, excluding tax. No price was estimated, negotiated or taken from a third-party aggregator.
+- Prices were read on each edition's retrieval date (2026-10-26 for the first reading, 2026-11-20 for November 2026, 2026-12-11 for December 2026) on each provider's official public pricing page, in USD per GPU-hour, excluding tax. No price was estimated, negotiated or taken from a third-party aggregator.
 - One price per provider, GPU and offer type. When a provider lists several configurations for the same GPU, the lowest listed price was kept, and the listing is recorded in the data.
 - Multi-GPU instances are converted to a per-GPU price by dividing the instance price by the number of GPUs (for example CoreWeave and AWS 8-GPU instances).
 - On-demand and spot, preemptible or community prices are reported separately. AWS prices are Capacity Block rates, a short-term reservation, and are not included in the on-demand statistics.

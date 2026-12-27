@@ -3,10 +3,10 @@
     "provider": "Runpod",
     "gpu": "H100 SXM",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 3.99,
+    "price_usd_per_gpu_hour": 4.39,
     "listing": "Secure Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -15,7 +15,7 @@
     "price_usd_per_gpu_hour": 2.89,
     "listing": "Secure Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -24,7 +24,7 @@
     "price_usd_per_gpu_hour": 5.29,
     "listing": "Secure Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -33,16 +33,25 @@
     "price_usd_per_gpu_hour": 7.99,
     "listing": "Secure Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Runpod",
+    "gpu": "B300",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 8.99,
+    "listing": "Secure Cloud",
+    "source_url": "https://www.runpod.io/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
     "gpu": "A100 80GB",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 1.79,
-    "listing": "Secure Cloud, PCIe and SXM",
+    "price_usd_per_gpu_hour": 2.09,
+    "listing": "Secure Cloud, PCIe (SXM: $2.19)",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -51,7 +60,7 @@
     "price_usd_per_gpu_hour": 1.09,
     "listing": "Secure Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -60,16 +69,25 @@
     "price_usd_per_gpu_hour": 0.89,
     "listing": "Secure Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
     "gpu": "RTX 5090",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 1.19,
+    "price_usd_per_gpu_hour": 1.39,
     "listing": "Secure Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Runpod",
+    "gpu": "RTX PRO 6000",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 2.69,
+    "listing": "Secure Cloud, 96 GB",
+    "source_url": "https://www.runpod.io/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -78,7 +96,7 @@
     "price_usd_per_gpu_hour": 2.69,
     "listing": "Community Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -87,7 +105,7 @@
     "price_usd_per_gpu_hour": 1.99,
     "listing": "Community Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -96,7 +114,7 @@
     "price_usd_per_gpu_hour": 3.59,
     "listing": "Community Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -105,7 +123,16 @@
     "price_usd_per_gpu_hour": 5.98,
     "listing": "Community Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Runpod",
+    "gpu": "B300",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 6.94,
+    "listing": "Community Cloud",
+    "source_url": "https://www.runpod.io/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -114,7 +141,7 @@
     "price_usd_per_gpu_hour": 1.19,
     "listing": "Community Cloud, PCIe",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -123,7 +150,7 @@
     "price_usd_per_gpu_hour": 0.79,
     "listing": "Community Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -132,7 +159,7 @@
     "price_usd_per_gpu_hour": 0.34,
     "listing": "Community Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Runpod",
@@ -141,43 +168,52 @@
     "price_usd_per_gpu_hour": 0.69,
     "listing": "Community Cloud",
     "source_url": "https://www.runpod.io/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Runpod",
+    "gpu": "RTX PRO 6000",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 1.69,
+    "listing": "Community Cloud, 96 GB",
+    "source_url": "https://www.runpod.io/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Lambda",
     "gpu": "H100 SXM",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 3.99,
-    "listing": "8x instance, per GPU (1x: $4.29)",
-    "source_url": "https://lambda.ai/pricing",
-    "retrieved": "2026-10-26"
+    "price_usd_per_gpu_hour": 4.59,
+    "listing": "8x instance, per GPU (1x: $4.89)",
+    "source_url": "https://lambda.com/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Lambda",
     "gpu": "H100 PCIe",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 3.29,
+    "price_usd_per_gpu_hour": 3.79,
     "listing": "1x instance",
-    "source_url": "https://lambda.ai/pricing",
-    "retrieved": "2026-10-26"
+    "source_url": "https://lambda.com/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Lambda",
     "gpu": "B200",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 6.69,
-    "listing": "8x instance, per GPU (1x: $6.99)",
-    "source_url": "https://lambda.ai/pricing",
-    "retrieved": "2026-10-26"
+    "price_usd_per_gpu_hour": 7.69,
+    "listing": "8x instance, per GPU (1x: $7.99)",
+    "source_url": "https://lambda.com/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Lambda",
     "gpu": "A100 80GB",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 2.79,
+    "price_usd_per_gpu_hour": 3.19,
     "listing": "8x SXM instance, per GPU",
-    "source_url": "https://lambda.ai/pricing",
-    "retrieved": "2026-10-26"
+    "source_url": "https://lambda.com/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "CoreWeave",
@@ -186,7 +222,7 @@
     "price_usd_per_gpu_hour": 6.155,
     "listing": "HGX H100, 8x instance $49.24 / 8, North America",
     "source_url": "https://www.coreweave.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "CoreWeave",
@@ -195,7 +231,7 @@
     "price_usd_per_gpu_hour": 6.305,
     "listing": "HGX H200, 8x instance $50.44 / 8, North America",
     "source_url": "https://www.coreweave.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "CoreWeave",
@@ -204,7 +240,7 @@
     "price_usd_per_gpu_hour": 8.6,
     "listing": "HGX B200, 8x instance $68.80 / 8, North America",
     "source_url": "https://www.coreweave.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "CoreWeave",
@@ -213,7 +249,7 @@
     "price_usd_per_gpu_hour": 2.7,
     "listing": "8x instance $21.60 / 8, North America",
     "source_url": "https://www.coreweave.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "CoreWeave",
@@ -222,7 +258,79 @@
     "price_usd_per_gpu_hour": 2.25,
     "listing": "8x instance $18.00 / 8, North America",
     "source_url": "https://www.coreweave.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "CoreWeave",
+    "gpu": "RTX PRO 6000",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 2.5,
+    "listing": "Server Edition, high memory, 8x instance $20.00 / 8, North America",
+    "source_url": "https://www.coreweave.com/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "CoreWeave",
+    "gpu": "H100 SXM",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 2.46375,
+    "listing": "HGX H100, 8x instance spot $19.71 / 8, North America",
+    "source_url": "https://www.coreweave.com/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "CoreWeave",
+    "gpu": "H200",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 2.61625,
+    "listing": "HGX H200, 8x instance spot $20.93 / 8, North America",
+    "source_url": "https://www.coreweave.com/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "CoreWeave",
+    "gpu": "B200",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 4.26375,
+    "listing": "HGX B200, 8x instance spot $34.11 / 8, North America",
+    "source_url": "https://www.coreweave.com/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "CoreWeave",
+    "gpu": "B300",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 4.48,
+    "listing": "HGX B300, 8x instance spot $35.84 / 8, North America",
+    "source_url": "https://www.coreweave.com/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "CoreWeave",
+    "gpu": "A100 80GB",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 1.20625,
+    "listing": "8x instance spot $9.65 / 8, North America",
+    "source_url": "https://www.coreweave.com/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "CoreWeave",
+    "gpu": "L40S",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 0.985,
+    "listing": "8x instance spot $7.88 / 8, North America",
+    "source_url": "https://www.coreweave.com/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "CoreWeave",
+    "gpu": "RTX PRO 6000",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 1.38625,
+    "listing": "Server Edition, high memory, 8x instance spot $11.09 / 8, North America",
+    "source_url": "https://www.coreweave.com/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Together AI",
@@ -231,7 +339,7 @@
     "price_usd_per_gpu_hour": 3.99,
     "listing": "HGX H100 GPU cluster, pay as you go",
     "source_url": "https://www.together.ai/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Together AI",
@@ -240,16 +348,25 @@
     "price_usd_per_gpu_hour": 5.99,
     "listing": "HGX H200 GPU cluster, pay as you go",
     "source_url": "https://www.together.ai/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Together AI",
     "gpu": "B200",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 8.19,
+    "price_usd_per_gpu_hour": 9.29,
     "listing": "HGX B200 GPU cluster, pay as you go",
     "source_url": "https://www.together.ai/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Together AI",
+    "gpu": "B300",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 11.49,
+    "listing": "HGX B300 GPU cluster, pay as you go",
+    "source_url": "https://www.together.ai/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Together AI",
@@ -258,7 +375,7 @@
     "price_usd_per_gpu_hour": 1.99,
     "listing": "preemptible HGX H100",
     "source_url": "https://www.together.ai/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Together AI",
@@ -267,16 +384,34 @@
     "price_usd_per_gpu_hour": 2.99,
     "listing": "preemptible HGX H200",
     "source_url": "https://www.together.ai/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Together AI",
     "gpu": "B200",
     "offer": "spot-community",
-    "price_usd_per_gpu_hour": 4.09,
+    "price_usd_per_gpu_hour": 4.65,
     "listing": "preemptible HGX B200",
     "source_url": "https://www.together.ai/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Together AI",
+    "gpu": "B300",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 5.75,
+    "listing": "preemptible HGX B300",
+    "source_url": "https://www.together.ai/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Nebius",
+    "gpu": "H100 SXM",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 4.5,
+    "listing": "HGX H100, on-demand",
+    "source_url": "https://nebius.com/prices",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Nebius",
@@ -285,7 +420,7 @@
     "price_usd_per_gpu_hour": 5.4,
     "listing": "on-demand",
     "source_url": "https://nebius.com/prices",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Nebius",
@@ -294,7 +429,16 @@
     "price_usd_per_gpu_hour": 8.5,
     "listing": "on-demand",
     "source_url": "https://nebius.com/prices",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Nebius",
+    "gpu": "B300",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 9.5,
+    "listing": "HGX B300, on-demand",
+    "source_url": "https://nebius.com/prices",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Nebius",
@@ -303,7 +447,16 @@
     "price_usd_per_gpu_hour": 1.55,
     "listing": "from, Intel CPU configuration",
     "source_url": "https://nebius.com/prices",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Nebius",
+    "gpu": "RTX PRO 6000",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 1.8,
+    "listing": "on-demand",
+    "source_url": "https://nebius.com/prices",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "DigitalOcean",
@@ -312,7 +465,7 @@
     "price_usd_per_gpu_hour": 4.41,
     "listing": "HGX H100 GPU Droplet",
     "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "DigitalOcean",
@@ -321,7 +474,7 @@
     "price_usd_per_gpu_hour": 4.47,
     "listing": "HGX H200 GPU Droplet",
     "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "DigitalOcean",
@@ -330,7 +483,16 @@
     "price_usd_per_gpu_hour": 1.57,
     "listing": "GPU Droplet",
     "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "DigitalOcean",
+    "gpu": "B300",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 6.17,
+    "listing": "HGX B300 spot GPU Droplet, current spot price",
+    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Hyperstack",
@@ -339,7 +501,7 @@
     "price_usd_per_gpu_hour": 3.2,
     "listing": "on-demand",
     "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Hyperstack",
@@ -348,7 +510,7 @@
     "price_usd_per_gpu_hour": 3.99,
     "listing": "H200 SXM, on-demand",
     "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Hyperstack",
@@ -357,7 +519,16 @@
     "price_usd_per_gpu_hour": 6.0,
     "listing": "on-demand",
     "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Hyperstack",
+    "gpu": "B300",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 7.4,
+    "listing": "on-demand",
+    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Hyperstack",
@@ -366,7 +537,25 @@
     "price_usd_per_gpu_hour": 1.35,
     "listing": "A100 80GB PCIe, on-demand (SXM: $1.60)",
     "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Hyperstack",
+    "gpu": "RTX PRO 6000",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 1.85,
+    "listing": "RTX Pro 6000 SE, on-demand",
+    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Hyperstack",
+    "gpu": "H100 PCIe",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 2.0,
+    "listing": "spot VM",
+    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Hyperstack",
@@ -375,7 +564,16 @@
     "price_usd_per_gpu_hour": 1.08,
     "listing": "spot",
     "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Hyperstack",
+    "gpu": "RTX PRO 6000",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 1.48,
+    "listing": "RTX Pro 6000 SE, spot VM",
+    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Thunder Compute",
@@ -384,7 +582,7 @@
     "price_usd_per_gpu_hour": 3.2,
     "listing": "GPU instance",
     "source_url": "https://www.thundercompute.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Thunder Compute",
@@ -393,7 +591,7 @@
     "price_usd_per_gpu_hour": 1.09,
     "listing": "GPU instance",
     "source_url": "https://www.thundercompute.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "JarvisLabs",
@@ -402,7 +600,7 @@
     "price_usd_per_gpu_hour": 3.49,
     "listing": "on-demand",
     "source_url": "https://jarvislabs.ai/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "JarvisLabs",
@@ -411,7 +609,7 @@
     "price_usd_per_gpu_hour": 4.59,
     "listing": "H200 SXM, on-demand",
     "source_url": "https://jarvislabs.ai/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "JarvisLabs",
@@ -420,97 +618,178 @@
     "price_usd_per_gpu_hour": 1.49,
     "listing": "on-demand",
     "source_url": "https://jarvislabs.ai/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "JarvisLabs",
+    "gpu": "RTX PRO 6000",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 2.19,
+    "listing": "RTX Pro 6000 Blackwell, on-demand",
+    "source_url": "https://jarvislabs.ai/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "JarvisLabs",
+    "gpu": "H100 SXM",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 1.54,
+    "listing": "spot",
+    "source_url": "https://jarvislabs.ai/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "JarvisLabs",
+    "gpu": "H200",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 2.29,
+    "listing": "H200 SXM, spot",
+    "source_url": "https://jarvislabs.ai/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "JarvisLabs",
+    "gpu": "A100 80GB",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 0.89,
+    "listing": "spot",
+    "source_url": "https://jarvislabs.ai/pricing",
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "JarvisLabs",
+    "gpu": "RTX PRO 6000",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 1.15,
+    "listing": "RTX Pro 6000 Blackwell, spot",
+    "source_url": "https://jarvislabs.ai/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Verda (DataCrunch)",
     "gpu": "H100 SXM",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 4.606,
+    "price_usd_per_gpu_hour": 5.453,
     "listing": "H100 SXM5 instance",
     "source_url": "https://verda.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Verda (DataCrunch)",
     "gpu": "H200",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 6.006,
+    "price_usd_per_gpu_hour": 6.973,
     "listing": "H200 SXM5 instance",
     "source_url": "https://verda.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Verda (DataCrunch)",
     "gpu": "B200",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 8.523,
+    "price_usd_per_gpu_hour": 9.796,
     "listing": "B200 SXM6 instance",
     "source_url": "https://verda.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Verda (DataCrunch)",
+    "gpu": "B300",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 12.92,
+    "listing": "B300 SXM6 instance",
+    "source_url": "https://verda.com/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Verda (DataCrunch)",
     "gpu": "A100 80GB",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 2.16,
+    "price_usd_per_gpu_hour": 2.446,
     "listing": "A100 SXM4 80GB instance",
     "source_url": "https://verda.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Verda (DataCrunch)",
     "gpu": "L40S",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 1.827,
+    "price_usd_per_gpu_hour": 2.079,
     "listing": "instance",
     "source_url": "https://verda.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Verda (DataCrunch)",
+    "gpu": "RTX PRO 6000",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 2.951,
+    "listing": "RTX PRO 6000 96GB instance",
+    "source_url": "https://verda.com/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Verda (DataCrunch)",
     "gpu": "H100 SXM",
     "offer": "spot-community",
-    "price_usd_per_gpu_hour": 2.303,
+    "price_usd_per_gpu_hour": 2.727,
     "listing": "spot",
     "source_url": "https://verda.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Verda (DataCrunch)",
     "gpu": "H200",
     "offer": "spot-community",
-    "price_usd_per_gpu_hour": 3.003,
+    "price_usd_per_gpu_hour": 3.487,
     "listing": "spot",
     "source_url": "https://verda.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Verda (DataCrunch)",
     "gpu": "B200",
     "offer": "spot-community",
-    "price_usd_per_gpu_hour": 4.262,
+    "price_usd_per_gpu_hour": 4.898,
     "listing": "spot",
     "source_url": "https://verda.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Verda (DataCrunch)",
+    "gpu": "B300",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 6.46,
+    "listing": "spot",
+    "source_url": "https://verda.com/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Verda (DataCrunch)",
     "gpu": "A100 80GB",
     "offer": "spot-community",
-    "price_usd_per_gpu_hour": 1.08,
+    "price_usd_per_gpu_hour": 1.223,
     "listing": "spot",
     "source_url": "https://verda.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Verda (DataCrunch)",
     "gpu": "L40S",
     "offer": "spot-community",
-    "price_usd_per_gpu_hour": 0.9135,
+    "price_usd_per_gpu_hour": 1.04,
     "listing": "spot",
     "source_url": "https://verda.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Verda (DataCrunch)",
+    "gpu": "RTX PRO 6000",
+    "offer": "spot-community",
+    "price_usd_per_gpu_hour": 1.476,
+    "listing": "spot",
+    "source_url": "https://verda.com/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Massed Compute",
@@ -519,7 +798,7 @@
     "price_usd_per_gpu_hour": 3.14,
     "listing": "H100 SXM5, x1",
     "source_url": "https://vm.massedcompute.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Massed Compute",
@@ -528,7 +807,7 @@
     "price_usd_per_gpu_hour": 3.62,
     "listing": "H200 NVL, x1",
     "source_url": "https://vm.massedcompute.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Massed Compute",
@@ -537,7 +816,7 @@
     "price_usd_per_gpu_hour": 1.35,
     "listing": "A100 80GB, x1",
     "source_url": "https://vm.massedcompute.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Massed Compute",
@@ -546,7 +825,16 @@
     "price_usd_per_gpu_hour": 0.97,
     "listing": "x1",
     "source_url": "https://vm.massedcompute.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "Massed Compute",
+    "gpu": "RTX PRO 6000",
+    "offer": "on-demand",
+    "price_usd_per_gpu_hour": 2.19,
+    "listing": "RTX PRO 6000 Blackwell (96GB), x1",
+    "source_url": "https://vm.massedcompute.com/pricing",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Oblivus",
@@ -555,7 +843,7 @@
     "price_usd_per_gpu_hour": 4.31,
     "listing": "H100 80GB SXM5",
     "source_url": "https://www.oblivus.com/pricing/",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Oblivus",
@@ -564,7 +852,7 @@
     "price_usd_per_gpu_hour": 3.5,
     "listing": "H100 80GB PCIe",
     "source_url": "https://www.oblivus.com/pricing/",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Oblivus",
@@ -573,7 +861,7 @@
     "price_usd_per_gpu_hour": 3.99,
     "listing": "H200 141GB SXM5",
     "source_url": "https://www.oblivus.com/pricing/",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Oblivus",
@@ -582,7 +870,7 @@
     "price_usd_per_gpu_hour": 1.47,
     "listing": "A100 80GB PCIe",
     "source_url": "https://www.oblivus.com/pricing/",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Oblivus",
@@ -591,16 +879,16 @@
     "price_usd_per_gpu_hour": 0.64,
     "listing": "on-demand",
     "source_url": "https://www.oblivus.com/pricing/",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "CloudRift",
     "gpu": "RTX 4090",
     "offer": "on-demand",
-    "price_usd_per_gpu_hour": 0.39,
+    "price_usd_per_gpu_hour": 0.45,
     "listing": "on-demand",
     "source_url": "https://www.cloudrift.ai/gpu-rentals",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "CloudRift",
@@ -609,34 +897,34 @@
     "price_usd_per_gpu_hour": 0.65,
     "listing": "on-demand",
     "source_url": "https://www.cloudrift.ai/gpu-rentals",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Salad",
     "gpu": "RTX 4090",
     "offer": "spot-community",
     "price_usd_per_gpu_hour": 0.16,
-    "listing": "distributed, lowest (batch) priority; high priority $0.330",
+    "listing": "distributed, lowest (batch) priority; high priority $0.440",
     "source_url": "https://salad.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Salad",
     "gpu": "RTX 5090",
     "offer": "spot-community",
     "price_usd_per_gpu_hour": 0.25,
-    "listing": "distributed, lowest (batch) priority; high priority $0.500",
+    "listing": "distributed, lowest (batch) priority; high priority $0.600",
     "source_url": "https://salad.com/pricing",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "Lium",
     "gpu": "RTX 4090",
     "offer": "spot-community",
-    "price_usd_per_gpu_hour": 0.65,
+    "price_usd_per_gpu_hour": 0.35,
     "listing": "marketplace, lowest live ask",
     "source_url": "https://lium.io/gpu/rtx-4090",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "AWS",
@@ -645,7 +933,7 @@
     "price_usd_per_gpu_hour": 5.97,
     "listing": "p5.48xlarge Capacity Block, US East (N. Virginia), $47.757 / 8",
     "source_url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "AWS",
@@ -654,7 +942,7 @@
     "price_usd_per_gpu_hour": 6.866,
     "listing": "p5e.48xlarge Capacity Block, US East (Ohio), $54.924 / 8",
     "source_url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "AWS",
@@ -663,7 +951,16 @@
     "price_usd_per_gpu_hour": 14.208,
     "listing": "p6-b200.48xlarge Capacity Block, US East (N. Virginia), $113.666 / 8",
     "source_url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
+  },
+  {
+    "provider": "AWS",
+    "gpu": "B300",
+    "offer": "reserved-capacity-block",
+    "price_usd_per_gpu_hour": 16.146,
+    "listing": "p6-b300.48xlarge Capacity Block, US East (N. Virginia), $129.168 / 8",
+    "source_url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
+    "retrieved": "2026-11-20"
   },
   {
     "provider": "AWS",
@@ -672,6 +969,6 @@
     "price_usd_per_gpu_hour": 2.546,
     "listing": "p4de.24xlarge Capacity Block, US East (N. Virginia), $20.369 / 8",
     "source_url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-    "retrieved": "2026-10-26"
+    "retrieved": "2026-11-20"
   }
 ]
