@@ -158,7 +158,7 @@ Spot, preemptible and community statistics, and the AWS Capacity Block prices, a
 | DigitalOcean | https://www.digitalocean.com/pricing/gpu-droplets |
 | Hyperstack | https://www.hyperstack.cloud/gpu-pricing |
 | JarvisLabs | https://jarvislabs.ai/pricing |
-| Lambda | https://lambda.ai/pricing |
+| Lambda | https://lambda.com/pricing |
 | Lium | https://lium.io/gpu/rtx-4090 |
 | Massed Compute | https://vm.massedcompute.com/pricing |
 | Nebius | https://nebius.com/prices |

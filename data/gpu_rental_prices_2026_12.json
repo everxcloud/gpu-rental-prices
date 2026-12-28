@@ -185,7 +185,7 @@
     "offer": "on-demand",
     "price_usd_per_gpu_hour": 4.59,
     "listing": "8x instance, per GPU (1x: $4.89)",
-    "source_url": "https://lambda.ai/pricing",
+    "source_url": "https://lambda.com/pricing",
     "retrieved": "2026-12-28"
   },
   {
@@ -194,7 +194,7 @@
     "offer": "on-demand",
     "price_usd_per_gpu_hour": 3.79,
     "listing": "1x instance",
-    "source_url": "https://lambda.ai/pricing",
+    "source_url": "https://lambda.com/pricing",
     "retrieved": "2026-12-28"
   },
   {
@@ -203,7 +203,7 @@
     "offer": "on-demand",
     "price_usd_per_gpu_hour": 7.69,
     "listing": "8x instance, per GPU (1x: $7.99)",
-    "source_url": "https://lambda.ai/pricing",
+    "source_url": "https://lambda.com/pricing",
     "retrieved": "2026-12-28"
   },
   {
@@ -212,7 +212,7 @@
     "offer": "on-demand",
     "price_usd_per_gpu_hour": 3.19,
     "listing": "8x SXM instance, per GPU",
-    "source_url": "https://lambda.ai/pricing",
+    "source_url": "https://lambda.com/pricing",
     "retrieved": "2026-12-28"
   },
   {
