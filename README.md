@@ -69,6 +69,8 @@ The dataset is published by EverXCloud Inc., a US-based GPU rental marketplace. 
 - EverXCloud live prices (not part of this dataset): [GPU rental prices](https://everxcloud.ai/en/pricing?utm_source=github&utm_medium=social&utm_campaign=prices_2612)
 - Website: https://everxcloud.ai
 
+**Rent one of these today (EverXCloud Premium, from the card pages, read 2026-12-31):** [H100 SXM 80GB from $6.51/hr](https://everxcloud.ai/en/gpu/h100-sxm-80gb?utm_source=github&utm_medium=social&utm_campaign=gpu-rental-prices) · [H200 141GB from $7.80/hr](https://everxcloud.ai/en/gpu/h200-141gb?utm_source=github&utm_medium=social&utm_campaign=gpu-rental-prices) · [A100 SXM 80GB from $1.58/hr](https://everxcloud.ai/en/gpu/a100-sxm-80gb?utm_source=github&utm_medium=social&utm_campaign=gpu-rental-prices) · [L40S 48GB from $1.08/hr](https://everxcloud.ai/en/gpu/l40s-48gb?utm_source=github&utm_medium=social&utm_campaign=gpu-rental-prices). New accounts get $5 free credit. These EverXCloud prices are not part of the dataset below.
+
 ## Key findings (December 2026)
 
 - The median on-demand H100 SXM price across 12 providers is $4.35 per GPU-hour, from $3.20 to $8.07: the most expensive listing costs 2.5× the cheapest.
